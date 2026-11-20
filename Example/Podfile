@@ -5,9 +5,9 @@ target 'IMAccountKit_Example' do
   # pod 'IMBaseKit', :path => '../../IMBaseKit'
   # pod 'IMUIKit', :path => '../../IMUIKit'
   # pod 'IMAccountKit', :path => '../'
-  pod 'IMBaseKit', :git => 'https://github.com/INMO-X/IMBaseKit.git', :tag => '0.1.0'
-  pod 'IMUIKit', :git => 'https://github.com/INMO-X/IMUIKit.git', :tag => '0.1.0'
-  pod 'IMAccountKit', :git => 'https://github.com/INMO-X/IMAccountKit.git', :tag => '0.1.0'
+  pod 'IMBaseKit', :git => 'https://github.com/INMO-X/IMBaseKit.git', :tag => '0.1.2'
+  pod 'IMUIKit', :git => 'https://github.com/INMO-X/IMUIKit.git', :tag => '0.1.2'
+  pod 'IMAccountKit', :git => 'https://github.com/INMO-X/IMAccountKit.git', :tag => '0.1.2'
 
   target 'IMAccountKit_Tests' do
     inherit! :search_paths
