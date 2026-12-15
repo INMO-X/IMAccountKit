@@ -6,16 +6,16 @@ PODS:
     - CocoaLumberjack/Core
   - Connectivity (8.0.1)
   - CryptoSwift (1.10.0)
-  - IMAccountKit (0.1.2):
+  - IMAccountKit (0.1.5):
     - ActiveLabel (= 1.1.0)
-    - IMBaseKit (= 0.1.2)
-    - IMUIKit (= 0.1.2)
+    - IMBaseKit (= 0.1.5)
+    - IMUIKit (= 0.1.5)
     - Kingfisher (= 8.12.0)
     - RxCocoa (= 6.9.0)
     - RxSwift (= 6.9.0)
     - SnapKit (= 5.7.1)
     - Then (= 3.0.0)
-  - IMBaseKit (0.1.2):
+  - IMBaseKit (0.1.5):
     - CocoaLumberjack/Swift (= 3.9.1)
     - Connectivity (= 8.0.1)
     - CryptoSwift (= 1.10.0)
@@ -23,9 +23,9 @@ PODS:
     - MMKV (= 2.4.2)
     - Moya (= 15.0.0)
     - ObjectMapper (= 4.4.2)
-  - IMUIKit (0.1.2):
+  - IMUIKit (0.1.5):
     - ActiveLabel (= 1.1.0)
-    - IMBaseKit (= 0.1.2)
+    - IMBaseKit (= 0.1.5)
     - Kingfisher (= 8.12.0)
     - MJRefresh (= 3.7.9)
     - RxCocoa (= 6.9.0)
@@ -58,9 +58,9 @@ PODS:
   - TZImagePickerController/Location (3.8.12)
 
 DEPENDENCIES:
-  - IMAccountKit (from `https://github.com/INMO-X/IMAccountKit.git`, tag `0.1.2`)
-  - IMBaseKit (from `https://github.com/INMO-X/IMBaseKit.git`, tag `0.1.2`)
-  - IMUIKit (from `https://github.com/INMO-X/IMUIKit.git`, tag `0.1.2`)
+  - IMAccountKit (from `https://github.com/INMO-X/IMAccountKit.git`, tag `0.1.5`)
+  - IMBaseKit (from `https://github.com/INMO-X/IMBaseKit.git`, tag `0.1.5`)
+  - IMUIKit (from `https://github.com/INMO-X/IMUIKit.git`, tag `0.1.5`)
 
 SPEC REPOS:
   trunk:
@@ -85,24 +85,24 @@ SPEC REPOS:
 EXTERNAL SOURCES:
   IMAccountKit:
     :git: https://github.com/INMO-X/IMAccountKit.git
-    :tag: 0.1.2
+    :tag: 0.1.5
   IMBaseKit:
     :git: https://github.com/INMO-X/IMBaseKit.git
-    :tag: 0.1.2
+    :tag: 0.1.5
   IMUIKit:
     :git: https://github.com/INMO-X/IMUIKit.git
-    :tag: 0.1.2
+    :tag: 0.1.5
 
 CHECKOUT OPTIONS:
   IMAccountKit:
     :git: https://github.com/INMO-X/IMAccountKit.git
-    :tag: 0.1.2
+    :tag: 0.1.5
   IMBaseKit:
     :git: https://github.com/INMO-X/IMBaseKit.git
-    :tag: 0.1.2
+    :tag: 0.1.5
   IMUIKit:
     :git: https://github.com/INMO-X/IMUIKit.git
-    :tag: 0.1.2
+    :tag: 0.1.5
 
 SPEC CHECKSUMS:
   ActiveLabel: 5e3f4de79a1952d4604b845a0610d4776e4b82b3
@@ -110,9 +110,9 @@ SPEC CHECKSUMS:
   CocoaLumberjack: e4ba3b414dfca8c1916c6303d37f63b3a95134c6
   Connectivity: f9e562568f32d7a297412d939edac9f3959db96f
   CryptoSwift: e2e7776512f250e66205955da748e7a4e4abffe0
-  IMAccountKit: 71d53ed3110b7f033319621cf0509590b19dafb8
-  IMBaseKit: ecbdbe48fb3f5d0dce7900ad0466c9376ee03b04
-  IMUIKit: 966af1e69f594df6a5a2ba2eca0ea88eca39362a
+  IMAccountKit: cf094585da9b5eb37ddd1a5e242d27704da8428e
+  IMBaseKit: 2f3d7d8f48d54a881e97547f8deda9b0c3a6dabe
+  IMUIKit: 4ffdda48b163dedc11a606a558b3d708df0d33b0
   Kingfisher: 64e06c7d1a9851ecff9d1b14f92ad01141263dae
   MJRefresh: ff9e531227924c84ce459338414550a05d2aea78
   MMKV: d37bccee64404d7c3e1457fabd9368e78d69a80f
@@ -126,6 +126,6 @@ SPEC CHECKSUMS:
   Then: 844265ae87834bbe1147d91d5d41a404da2ec27d
   TZImagePickerController: 3751b9b850d00802e9f4f7bd8e1365ee5c4f0990
 
-PODFILE CHECKSUM: 8990c490b5e8fc570bc8cf41acc3f508450ffc4e
+PODFILE CHECKSUM: a73f10125088bbfc4d0ed6a01e6554f1de381fdf
 
 COCOAPODS: 1.17.0
