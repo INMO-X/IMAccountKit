@@ -1,6 +1,6 @@
 # IMAccountKit Example
 
-用 tag `0.1.2` 检查 `IMAccountKit.bundle` 里的 `Agree` / `Disagree`，并打开 `IMLoginViewController`。
+用 tag `0.1.5` 检查 `IMAccountKit.bundle` 里的 `Agree` / `Disagree`，并打开 `IMLoginViewController`。
 
 ```bash
 cd Example

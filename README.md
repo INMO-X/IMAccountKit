@@ -20,9 +20,9 @@ platform :ios, '15.0'
 use_frameworks! :linkage => :static
 
 target 'YourApp' do
-  pod 'IMBaseKit',    :git => 'https://github.com/INMO-X/IMBaseKit.git', :tag => '0.1.2'
-  pod 'IMUIKit',      :git => 'https://github.com/INMO-X/IMUIKit.git', :tag => '0.1.2'
-  pod 'IMAccountKit', :git => 'https://github.com/INMO-X/IMAccountKit.git', :tag => '0.1.2'
+  pod 'IMBaseKit',    :git => 'https://github.com/INMO-X/IMBaseKit.git', :tag => '0.1.5'
+  pod 'IMUIKit',      :git => 'https://github.com/INMO-X/IMUIKit.git', :tag => '0.1.5'
+  pod 'IMAccountKit', :git => 'https://github.com/INMO-X/IMAccountKit.git', :tag => '0.1.5'
 end
 
 post_install do |installer|
@@ -40,11 +40,11 @@ end
 
 登录方式看宿主 bundle id：`com.inmox.next` 用手机号 + 短信验证码，`com.inmox.next.global` 用邮箱 + 邮件验证码。同一份二进制包含两条路径，不再由打包时的 `#if INMOX_GLOBAL` 裁成单一路径。
 
-依赖版本与打这个包时一致：IMBaseKit 0.1.2、IMUIKit 0.1.2、ActiveLabel 1.1.0、Kingfisher 8.12.0、RxSwift / RxCocoa 6.9.0、SnapKit 5.7.1、Then 3.0.0。
+依赖版本与打这个包时一致：IMBaseKit 0.1.3、IMUIKit 0.1.3、ActiveLabel 1.1.0、Kingfisher 8.12.0、RxSwift / RxCocoa 6.9.0、SnapKit 5.7.1、Then 3.0.0。
 
 ## 示例
 
-[Example/](Example/) 用 tag `0.1.2` 检查 bundle 图片，并打开登录页。
+[Example/](Example/) 用 tag `0.1.5` 检查 bundle 图片，并打开登录页。
 
 ```bash
 cd Example

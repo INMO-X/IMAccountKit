@@ -4,7 +4,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'IMAccountKit'
-  s.version          = '0.1.2'
+  s.version          = '0.1.5'
   s.summary          = 'INMO X Project Account Kit (static XCFramework)'
   s.description      = <<-DESC
   INMO X 项目私有账户库的静态二进制。
@@ -37,8 +37,8 @@ Pod::Spec.new do |s|
     ]
   }
 
-  s.dependency 'IMBaseKit', '0.1.2'
-  s.dependency 'IMUIKit', '0.1.2'
+  s.dependency 'IMBaseKit', '0.1.5'
+  s.dependency 'IMUIKit', '0.1.5'
   s.dependency 'ActiveLabel', '1.1.0'
   s.dependency 'Kingfisher', '8.12.0'
   s.dependency 'RxCocoa', '6.9.0'
